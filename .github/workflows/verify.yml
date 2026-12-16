@@ -1,0 +1,27 @@
+name: verify
+
+on: [push, pull_request]
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unpack raw crawl output
+        run: tar xzf data/raw/consol_hits.tgz -C data
+
+      - name: Rebuild every published figure
+        run: |
+          python3 src/consol.py
+          python3 src/consol_report.py
+          python3 src/build_summary.py
+          python3 src/build_charts.py
+
+      - name: Fail if any committed figure changed
+        run: |
+          git diff --exit-code -- data docs \
+            || { echo "::error::regenerated output differs from committed data"; exit 1; }

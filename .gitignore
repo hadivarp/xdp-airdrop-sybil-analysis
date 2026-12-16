@@ -1,0 +1,8 @@
+cache/
+__pycache__/
+*.pyc
+*.log
+data/consol_full/
+data/consol_sinks.csv
+data/consol_agg.json
+data/consol_dests_full.json

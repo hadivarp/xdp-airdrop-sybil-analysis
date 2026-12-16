@@ -1,0 +1,123 @@
+{
+ "crawl": {
+  "chunk_files": 1764,
+  "block_range": [
+   51903771,
+   65180128
+  ],
+  "events": 2947
+ },
+ "claimants_total": 2151,
+ "claimants_with_outflow": 1816,
+ "claimants_no_outflow": 335,
+ "pct_with_outflow": 84.4,
+ "xdp_moved": 75221018.72730057,
+ "destinations_total": 840,
+ "dest_contracts": 80,
+ "dest_eoas": 760,
+ "dest_unclassified": 0,
+ "xdp_to_contracts": 44713810.789731055,
+ "xdp_to_eoas": 30507207.937569518,
+ "xdp_to_unclassified": 0.0,
+ "multi_sender_dests_all": 98,
+ "eoa_sinks_multi": 63,
+ "eoa_sink_wallets": 151,
+ "eoa_sink_xdp": 5369253.672139923,
+ "largest_eoa_sink": {
+  "n_senders": 10,
+  "xdp": 1859745.451623728
+ },
+ "flagged_wallets": 17,
+ "flagged_with_outflow": 17,
+ "clusters_total": 6,
+ "clusters_sharing_a_destination": 2,
+ "clusters_funder_is_sink": 3,
+ "clusters_corroborated": 4,
+ "wallets_paying_funder_back": 6,
+ "xdp_returned_to_funders": 787393.6362760476,
+ "latency_median_h": 6.12,
+ "latency_n": 1664,
+ "moved_within_1h": 747,
+ "moved_within_24h": 915,
+ "moved_within_7d": 1607,
+ "corroboration": [
+  {
+   "funder": "0xb0a56bf2993e6f0b48d8071f66a3d735393a32e1",
+   "tier": "HIGH",
+   "n": 2,
+   "members_with_outflow": 2,
+   "shared_destination_count": 0,
+   "shared_eoa_destination_count": 0,
+   "funder_is_sink": true,
+   "xdp_returned_to_funder": 595343.258687,
+   "xdp_moved": 727091.1852017721,
+   "corroborated": true,
+   "members_paying_funder_back_count": 1
+  },
+  {
+   "funder": "0x7c932827bd96482ea58493d71d3d7d375c9b0e4d",
+   "tier": "HIGH",
+   "n": 2,
+   "members_with_outflow": 2,
+   "shared_destination_count": 1,
+   "shared_eoa_destination_count": 1,
+   "funder_is_sink": false,
+   "xdp_returned_to_funder": 0.0,
+   "xdp_moved": 287797.0,
+   "corroborated": true,
+   "members_paying_funder_back_count": 0
+  },
+  {
+   "funder": "0x144ffb342ca31940729e93b6e9a03c9ba5c88c84",
+   "tier": "HIGH",
+   "n": 2,
+   "members_with_outflow": 2,
+   "shared_destination_count": 0,
+   "shared_eoa_destination_count": 0,
+   "funder_is_sink": false,
+   "xdp_returned_to_funder": 0.0,
+   "xdp_moved": 72603.67511962425,
+   "corroborated": false,
+   "members_paying_funder_back_count": 0
+  },
+  {
+   "funder": "0xc9323346fe5f0a0c6378327c4445db2ee7bee5f9",
+   "tier": "HIGH",
+   "n": 5,
+   "members_with_outflow": 5,
+   "shared_destination_count": 0,
+   "shared_eoa_destination_count": 0,
+   "funder_is_sink": false,
+   "xdp_returned_to_funder": 0.0,
+   "xdp_moved": 392089.6390236882,
+   "corroborated": false,
+   "members_paying_funder_back_count": 0
+  },
+  {
+   "funder": "0xd011234f584d278c716dc306015d6dc7ffa4c539",
+   "tier": "HIGH",
+   "n": 4,
+   "members_with_outflow": 4,
+   "shared_destination_count": 1,
+   "shared_eoa_destination_count": 1,
+   "funder_is_sink": true,
+   "xdp_returned_to_funder": 154183.5090090476,
+   "xdp_moved": 154183.5090090476,
+   "corroborated": true,
+   "members_paying_funder_back_count": 4
+  },
+  {
+   "funder": "0x152b4c68fa08a271d1de51e45f04a9de7d38d7ab",
+   "tier": "HIGH",
+   "n": 2,
+   "members_with_outflow": 2,
+   "shared_destination_count": 0,
+   "shared_eoa_destination_count": 0,
+   "funder_is_sink": true,
+   "xdp_returned_to_funder": 37866.86858,
+   "xdp_moved": 84753.21003556457,
+   "corroborated": true,
+   "members_paying_funder_back_count": 1
+  }
+ ]
+}

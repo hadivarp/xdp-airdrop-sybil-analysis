@@ -1,0 +1,291 @@
+<title>XDP Claim Analysis</title>
+<style>
+  :root{
+    --surface-1:#fcfcfb; --plane:#f9f9f7; --border:#e4e3df;
+    --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#78776f;
+    --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s8:#e34948;
+    --grid:#e9e8e4; --axis:#c9c8c3;
+    --seq-100:#cde2fb; --seq-250:#86b6ef; --seq-400:#3987e5; --seq-550:#1c5cab; --seq-700:#0d366b;
+  }
+  @media (prefers-color-scheme:dark){ :root:where(:not([data-theme="light"])){
+    --surface-1:#1a1a19; --plane:#0d0d0d; --border:#333330;
+    --text-primary:#fff; --text-secondary:#c3c2b7; --text-muted:#8e8d84;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s8:#e66767;
+    --grid:#2a2a28; --axis:#44443f;
+  }}
+  :root[data-theme="dark"]{
+    --surface-1:#1a1a19; --plane:#0d0d0d; --border:#333330;
+    --text-primary:#fff; --text-secondary:#c3c2b7; --text-muted:#8e8d84;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s8:#e66767;
+    --grid:#2a2a28; --axis:#44443f;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--plane); color:var(--text-primary);
+    font:14px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    padding-block:40px; padding-left:20px; padding-right:20px;}
+  .wrap{max-width:1000px;margin:0 auto}
+  h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--text-secondary);margin:0 0 30px;font-size:14px}
+  .card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;
+    padding:22px;margin-bottom:22px}
+  h2{font-size:15px;margin:0 0 4px;letter-spacing:-.01em}
+  .note{color:var(--text-secondary);font-size:12.5px;margin:0 0 18px}
+  .caveat{color:var(--text-muted);font-size:12px;margin:14px 0 0;padding-top:12px;
+    border-top:1px solid var(--border)}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .gl{stroke:var(--grid);stroke-width:1}
+  .ax{stroke:var(--axis);stroke-width:1}
+  .tk{fill:var(--text-muted);font-size:11px}
+  .lbl{fill:var(--text-secondary);font-size:11.5px}
+  .val{fill:var(--text-primary);font-size:11.5px;font-weight:600}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .stat{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;
+    padding:14px 16px;flex:1 1 148px}
+  .stat b{display:block;font-size:21px;letter-spacing:-.02em;margin-bottom:2px}
+  .stat span{color:var(--text-secondary);font-size:11.5px}
+  table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:4px}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--border)}
+  th{color:var(--text-secondary);font-weight:600;font-size:11.5px}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  .pill{display:inline-block;padding:1px 7px;border-radius:99px;font-size:10.5px;font-weight:600}
+  .hi{background:color-mix(in srgb,var(--s8) 16%,transparent);color:var(--s8)}
+  .inf{background:color-mix(in srgb,var(--text-muted) 18%,transparent);color:var(--text-secondary)}
+  .scroll{overflow-x:auto}
+  .tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);
+    border:1px solid var(--border);border-radius:7px;padding:7px 10px;font-size:12px;
+    box-shadow:0 4px 14px rgba(0,0,0,.16);opacity:0;transition:opacity .1s;z-index:9;
+    font-variant-numeric:tabular-nums;max-width:280px}
+  .lgd{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary);margin-bottom:14px}
+  .lgd i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+</style>
+
+<div class="wrap">
+<h1>Who actually claimed the Doppler XDP airdrop?</h1>
+<p class="note" style="margin-top:-8px">Clustering covers the <strong>top 300 claimants</strong> (82.4% of claimed value). Outflow tracking covers <strong>all 2,151</strong>.</p>
+<p class="sub">2,717 allocations on Base, reconstructed from free public RPC. Read-only analysis — draft, not published.</p>
+
+<div class="stats" id="stats"></div>
+
+<div class="card">
+  <h2>1 · Claiming was over almost before it began</h2>
+  <p class="note">Cumulative XDP claimed, on a <strong>logarithmic time axis</strong> — on a linear axis the entire curve collapses into the first pixel.</p>
+  <svg id="curve" viewBox="0 0 900 310" role="img" aria-label="Cumulative XDP claimed over time, log time axis"></svg>
+  <p class="caveat">50% of all value claimed within 5 hours, 90% within 26 hours, ~97% within two days. The remaining two months of the claim window added under 3%.</p>
+</div>
+
+<div class="card">
+  <h2>2 · Funder → claimant: most shared funding is infrastructure</h2>
+  <p class="note">Each row is one funding address and the claimants it bankrolled. The decisive variable is the funder's own outbound transaction count (<span class="mono">n</span>).</p>
+  <div class="lgd">
+    <span><i style="background:var(--s8)"></i>Flagged cluster — private funder</span>
+    <span><i style="background:var(--text-muted)"></i>Excluded — exchange / bridge infrastructure</span>
+  </div>
+  <svg id="net" viewBox="0 0 900 460" role="img" aria-label="Funder to claimant network"></svg>
+  <p class="caveat">The largest shared funder has 6.7 million outbound transactions — an exchange hot wallet, not an operator. Counting it and its peers as sybils would have inflated the result roughly tenfold.</p>
+</div>
+
+<div class="card">
+  <h2>3 · Gas fingerprints mostly reflect wallet defaults, not coordination</h2>
+  <p class="note">Claim transactions by gas price and gas limit. Darker = more claims sharing that exact pair.</p>
+  <svg id="heat" viewBox="0 0 900 330" role="img" aria-label="Gas price by gas limit heatmap"></svg>
+  <p class="caveat">A single-function <span class="mono">claim()</span> yields an identical gas estimate for everyone, so the dominant cell is <strong>not</strong> evidence of coordination. This chart is here to show why the signal was discarded — only rare off-default combinations carry any weight.</p>
+</div>
+
+<div class="card">
+  <h2>4 · Where the tokens went — all 2,151 claimants</h2>
+  <p class="note">XDP leaving claimant wallets, by destination type. Complete: every outbound transfer by all 2,151 claimants, 13.3M blocks crawled.</p>
+  <svg id="sankey" viewBox="0 0 900 260" role="img" aria-label="Flow of claimed XDP to destination types"></svg>
+  <div class="scroll"><table id="dtab"></table></div>
+  <p class="note">Contract destinations are named; plain-wallet destinations are not, for the reason given below.</p>
+  <p class="caveat">59% of value went to contracts — routers, pools and deposit addresses. That is selling and bridging, not coordination. The signal worth having is the <strong>7%</strong> reaching plain wallets fed by two or more different claimants: 63 such sinks, 151 claimant wallets. Exchange deposit addresses and a person&rsquo;s own second wallet look identical at this resolution, so those are published as <strong>leads, not findings</strong>.</p>
+</div>
+
+<div class="card">
+  <h2>Flagged clusters</h2>
+  <div class="scroll"><table id="ctab"></table></div>
+</div>
+</div>
+<div class="tip" id="tip"></div>
+<script src="chartdata.js"></script>
+<script>
+const $=s=>document.querySelector(s), tip=$("#tip");
+const fmt=n=>n.toLocaleString(undefined,{maximumFractionDigits:0});
+const fmt2=n=>n.toLocaleString(undefined,{maximumFractionDigits:2});
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;
+  const r=tip.getBoundingClientRect();
+  tip.style.left=Math.min(e.clientX+14,innerWidth-r.width-10)+"px";
+  tip.style.top=Math.max(e.clientY-r.height-12,8)+"px";}
+function hideTip(){tip.style.opacity=0}
+const NS="http://www.w3.org/2000/svg";
+function el(t,a={}){const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);return n;}
+function txt(p,s,a){const n=el("text",a);n.textContent=s;p.append(n);return n;}
+
+const S=D.summary;
+$("#stats").innerHTML=[
+  [fmt(S.eligible),"addresses allocated"],
+  [fmt(S.claimed),"claimed ("+(S.claimed/S.eligible*100).toFixed(1)+"%)"],
+  [S.clusters,"flagged clusters (top 300)"],
+  [S.wallets,"clustered wallets"],
+  [fmt(S.xdp),"XDP flagged ("+S.pct_of_sample_value.toFixed(1)+"% of sample)"],
+  [S.infra_claimants,"excluded as infrastructure"],
+  [S.corroborated+" of "+S.clusters,"corroborated by outflow"],
+  [S.pct_with_outflow+"%","of all claimants moved XDP"]
+].map(([a,b])=>`<div class="stat"><b>${a}</b><span>${b}</span></div>`).join("");
+
+/* ---- 1. claim curve, log time ---- */
+(function(){
+  const sv=$("#curve"),W=900,H=310,M={t:18,r:20,b:48,l:64};
+  const pw=W-M.l-M.r, ph=H-M.t-M.b;
+  const pts=D.curve.map(([b,v,t])=>({v,t:new Date(t).getTime()}));
+  const t0=pts[0].t;
+  const hrs=p=>Math.max(0.25,(p.t-t0)/36e5);
+  const hmin=0.25, hmax=hrs(pts[pts.length-1]);
+  const LX=h=>M.l+(Math.log10(h)-Math.log10(hmin))/(Math.log10(hmax)-Math.log10(hmin))*pw;
+  const vmax=Math.max(...pts.map(p=>p.v));
+  const Y=v=>M.t+ph-v/vmax*ph;
+  for(let i=0;i<=4;i++){const v=vmax*i/4,y=Y(v);
+    sv.append(el("line",{class:"gl",x1:M.l,x2:M.l+pw,y1:y,y2:y}));
+    txt(sv,(v/1e6).toFixed(0)+"M",{class:"tk",x:M.l-9,y:y+4,"text-anchor":"end"});}
+  txt(sv,"XDP claimed",{class:"lbl",x:M.l-9,y:M.t-9,"text-anchor":"start"});
+  [[1,"1h"],[6,"6h"],[24,"1d"],[72,"3d"],[168,"7d"],[720,"30d"],[1440,"60d"]].forEach(([h,l])=>{
+    if(h>hmax)return; const x=LX(h);
+    sv.append(el("line",{class:"gl",x1:x,x2:x,y1:M.t,y2:M.t+ph,opacity:.6}));
+    sv.append(el("line",{class:"ax",x1:x,x2:x,y1:M.t+ph,y2:M.t+ph+5}));
+    txt(sv,l,{class:"tk",x,y:M.t+ph+19,"text-anchor":"middle"});});
+  txt(sv,"time since claim open (log scale)",{class:"lbl",x:M.l+pw/2,y:M.t+ph+40,"text-anchor":"middle"});
+  let dA=`M${LX(hmin)},${M.t+ph}`,dL="";
+  pts.forEach((p,i)=>{const x=LX(hrs(p)),y=Y(p.v);dA+=`L${x},${y}`;dL+=(i?"L":"M")+x+","+y;});
+  dA+=`L${LX(hmax)},${M.t+ph}Z`;
+  const defs=el("defs"),g=el("linearGradient",{id:"cg",x1:0,y1:0,x2:0,y2:1});
+  g.append(el("stop",{offset:"0%","stop-color":"var(--s1)","stop-opacity":.28}));
+  g.append(el("stop",{offset:"100%","stop-color":"var(--s1)","stop-opacity":.02}));
+  defs.append(g);sv.append(defs);
+  sv.append(el("path",{d:dA,fill:"url(#cg)"}));
+  sv.append(el("path",{d:dL,fill:"none",stroke:"var(--s1)","stroke-width":2,
+    "stroke-linejoin":"round","stroke-linecap":"round"}));
+  const half=pts.find(p=>p.v>=vmax*.5);
+  if(half){const x=LX(hrs(half));
+    sv.append(el("line",{x1:x,x2:x,y1:M.t,y2:M.t+ph,stroke:"var(--s2)","stroke-width":1.5,"stroke-dasharray":"4 3"}));
+    txt(sv,"50% at 5h",{class:"val",x:x+7,y:M.t+14});}
+  const cl=el("line",{x1:0,x2:0,y1:M.t,y2:M.t+ph,stroke:"var(--axis)","stroke-width":1,opacity:0});
+  const cd=el("circle",{r:4.5,fill:"var(--s1)",stroke:"var(--surface-1)","stroke-width":2,opacity:0});
+  sv.append(cl);sv.append(cd);
+  sv.append(el("rect",{x:M.l,y:M.t,width:pw,height:ph,fill:"transparent"}));
+  sv.addEventListener("mousemove",e=>{
+    const r=sv.getBoundingClientRect(),vx=(e.clientX-r.left)/r.width*W;
+    if(vx<M.l||vx>M.l+pw){cl.style.opacity=0;cd.style.opacity=0;hideTip();return;}
+    let best=pts[0];for(const p of pts) if(Math.abs(LX(hrs(p))-vx)<Math.abs(LX(hrs(best))-vx)) best=p;
+    const x=LX(hrs(best)),y=Y(best.v);
+    cl.setAttribute("x1",x);cl.setAttribute("x2",x);cl.style.opacity=.9;
+    cd.setAttribute("cx",x);cd.setAttribute("cy",y);cd.style.opacity=1;
+    const h=hrs(best);
+    showTip(e,`<b>${fmt(best.v)} XDP</b> &nbsp;${(best.v/vmax*100).toFixed(1)}%<br>
+      <span style="color:var(--text-secondary)">${h<48?h.toFixed(1)+" h":(h/24).toFixed(1)+" d"} after open</span>`);});
+  sv.addEventListener("mouseleave",()=>{cl.style.opacity=0;cd.style.opacity=0;hideTip();});
+})();
+
+/* ---- 2. funder network ---- */
+(function(){
+  const sv=$("#net"),W=900,M={l:250,rpad:120,t:18};
+  const infra=D.net.infra.slice().sort((a,b)=>b.members.length-a.members.length).slice(0,9);
+  const rows=[...D.net.clusters.map(c=>({...c,flag:true})),...infra.map(c=>({...c,flag:false}))];
+  const RH=23, maxN=Math.max(...rows.map(r=>r.members.length));
+  const pw=W-M.l-M.rpad;
+  const H=M.t+rows.length*RH+30; sv.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  rows.forEach((r,i)=>{
+    const y=M.t+i*RH+RH/2, col=r.flag?"var(--s8)":"var(--text-muted)";
+    txt(sv,(r.flag?r.id+" · ":"")+r.funder.slice(0,10)+"…",
+      {class:r.flag?"val":"lbl",x:M.l-84,y:y+4,"text-anchor":"end"});
+    txt(sv,"n="+(r.nonce>=1e6?(r.nonce/1e6).toFixed(1)+"M":r.nonce.toLocaleString()),
+      {class:"tk",x:M.l-12,y:y+4,"text-anchor":"end"});
+    const span=pw*(r.members.length/maxN);
+    sv.append(el("line",{x1:M.l,x2:M.l+Math.max(span,6),y1:y,y2:y,stroke:col,
+      "stroke-width":2,opacity:r.flag?.5:.28,"stroke-linecap":"round"}));
+    r.members.forEach((m,j)=>{
+      const x=M.l+(r.members.length===1?0:span*(j/(r.members.length-1||1)))+3;
+      const c=el("circle",{cx:Math.min(x,M.l+span+3),cy:y,r:r.flag?5.5:4,fill:col,
+        stroke:"var(--surface-1)","stroke-width":2,opacity:r.flag?1:.5});
+      c.style.cursor="pointer";
+      c.addEventListener("mousemove",e=>showTip(e,
+        `<b class="mono">${m.addr.slice(0,16)}…</b><br>${fmt2(m.alloc)} XDP<br>
+         funded ${m.funded.toFixed(6)} ETH<br>
+         <span style="color:var(--text-secondary)">${r.flag?r.id+" · flagged":"excluded — infrastructure"}</span>`));
+      c.addEventListener("mouseleave",hideTip); sv.append(c);});
+    txt(sv,r.members.length+" · "+fmt(r.xdp),
+      {class:r.flag?"val":"tk",x:W-8,y:y+4,"text-anchor":"end"});});
+  const sep=M.t+D.net.clusters.length*RH;
+  sv.append(el("line",{class:"gl",x1:14,x2:W-14,y1:sep,y2:sep,"stroke-dasharray":"3 3"}));
+  txt(sv,"wallets · XDP",{class:"tk",x:W-8,y:M.t-4,"text-anchor":"end"});
+})();
+
+/* ---- 3. gas heatmap ---- */
+(function(){
+  const sv=$("#heat"),W=900,M={t:18,r:18,b:62,l:92};
+  const byGp={}; D.heat.forEach(c=>byGp[c.gp]=(byGp[c.gp]||0)+c.n);
+  const gps=Object.keys(byGp).map(Number).sort((a,b)=>byGp[b]-byGp[a]).slice(0,12).sort((a,b)=>a-b);
+  const cells=D.heat.filter(c=>gps.includes(c.gp));
+  const gls=[...new Set(cells.map(c=>c.gl))].sort((a,b)=>a-b);
+  const cw=(W-M.l-M.r)/gps.length, ch=Math.min(26,220/gls.length);
+  const H=M.t+gls.length*ch+M.b; sv.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const max=Math.max(...cells.map(c=>c.n));
+  const ramp=["var(--seq-100)","var(--seq-250)","var(--seq-400)","var(--seq-550)","var(--seq-700)"];
+  const col=v=>ramp[Math.min(4,Math.floor(Math.sqrt(v/max)*4.999))];
+  gls.forEach((gl,r)=>txt(sv,gl.toLocaleString(),
+    {class:"tk",x:M.l-9,y:M.t+r*ch+ch/2+4,"text-anchor":"end"}));
+  txt(sv,"gas limit",{class:"lbl",x:M.l-9,y:M.t-5,"text-anchor":"end"});
+  // adaptive precision so no two labels read the same
+  let prec=2; while(prec<6 && new Set(gps.map(g=>(g/1e6).toFixed(prec))).size<gps.length) prec++;
+  gps.forEach((gp,c)=>txt(sv,(gp/1e6).toFixed(prec).replace(/0+$/,"").replace(/\.$/,""),
+    {class:"tk",x:M.l+c*cw+cw/2,y:M.t+gls.length*ch+15,"text-anchor":"middle",
+     "font-size":gps.length>10?9.5:11}));
+  txt(sv,"gas price (million wei)",{class:"lbl",x:M.l+(W-M.l-M.r)/2,y:M.t+gls.length*ch+36,"text-anchor":"middle"});
+  cells.forEach(c=>{
+    const ci=gps.indexOf(c.gp),ri=gls.indexOf(c.gl);
+    const x=M.l+ci*cw+1,y=M.t+ri*ch+1;
+    const rc=el("rect",{x,y,width:cw-2,height:ch-2,rx:3,fill:col(c.n)});
+    rc.style.cursor="pointer";
+    rc.addEventListener("mousemove",e=>showTip(e,
+      `<b>${c.n} claims</b><br>gas price ${c.gp.toLocaleString()} wei<br>gas limit ${c.gl.toLocaleString()}`));
+    rc.addEventListener("mouseleave",hideTip);sv.append(rc);
+    if(c.n>=Math.max(30,max*.25))
+      txt(sv,c.n,{x:x+cw/2-1,y:y+ch/2+3,"text-anchor":"middle",fill:"#fff","font-size":10.5,"font-weight":600});});
+})();
+
+/* ---- 4. sankey ---- */
+(function(){
+  const sv=$("#sankey"),W=900,H=260,M={t:26,b:26};
+  const agg=D.sankey.agg, total=D.sankey.total;
+  const ph=H-M.t-M.b, LX=170, RX=560, BW=26;
+  const cols=["var(--s1)","var(--s2)","var(--text-muted)"];
+  let y=M.t;
+  sv.append(el("rect",{x:LX-BW,y:M.t,width:BW,height:ph,rx:3,fill:"var(--s1)",opacity:.9}));
+  txt(sv,"claimant wallets",{class:"val",x:LX-BW-10,y:M.t+ph/2-4,"text-anchor":"end"});
+  txt(sv,fmt(total)+" XDP out",{class:"tk",x:LX-BW-10,y:M.t+ph/2+12,"text-anchor":"end"});
+  let sy=M.t;
+  agg.forEach((a,i)=>{
+    const [k,v]=a, h=Math.max(3,v/total*ph), col=cols[i%3];
+    const d=`M${LX},${sy} C${(LX+RX)/2},${sy} ${(LX+RX)/2},${y} ${RX},${y}
+             L${RX},${y+h} C${(LX+RX)/2},${y+h} ${(LX+RX)/2},${sy+h} ${LX},${sy+h} Z`;
+    const p=el("path",{d,fill:col,opacity:.42});
+    p.style.cursor="pointer";
+    p.addEventListener("mousemove",e=>showTip(e,`<b>${k}</b><br>${fmt2(v)} XDP<br>${(v/total*100).toFixed(1)}% of outflow`));
+    p.addEventListener("mouseleave",hideTip);sv.append(p);
+    sv.append(el("rect",{x:RX,y,width:BW,height:h,rx:3,fill:col,opacity:.95}));
+    txt(sv,k,{class:"val",x:RX+BW+10,y:y+h/2-3});
+    txt(sv,fmt(v)+" XDP · "+(v/total*100).toFixed(1)+"%",{class:"tk",x:RX+BW+10,y:y+h/2+12});
+    sy+=h; y+=h+6;});
+})();
+
+/* ---- tables ---- */
+$("#dtab").innerHTML="<tr><th>Largest destinations</th><th>Type</th><th class='n'>XDP received</th></tr>"+
+  D.sankey.top.map(([a,v,k])=>
+    `<tr><td class="${a.startsWith("0x")?"mono":""}" style="font-size:11.5px">${a.startsWith("0x")?a.slice(0,26)+"…":a}</td><td>${k}</td><td class="n">${fmt2(v)}</td></tr>`).join("");
+$("#ctab").innerHTML="<tr><th>Cluster</th><th>Funder</th><th class='n'>Funder tx count</th><th class='n'>Wallets</th><th class='n'>XDP</th><th>Tier</th></tr>"+
+  D.net.clusters.map(c=>`<tr><td>${c.id}</td>
+    <td class="mono" style="font-size:11.5px">${c.funder.slice(0,20)}…</td>
+    <td class="n">${c.nonce.toLocaleString()}</td><td class="n">${c.members.length}</td>
+    <td class="n">${fmt2(c.xdp)}</td><td><span class="pill hi">${c.tier}</span></td></tr>`).join("")+
+  `<tr><td colspan="3" style="color:var(--text-secondary)">17 funders excluded as infrastructure</td>
+   <td class="n">${S.infra_claimants}</td><td class="n">—</td><td><span class="pill inf">EXCLUDED</span></td></tr>`;
+</script>

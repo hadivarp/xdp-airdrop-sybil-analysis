@@ -1,0 +1,1468 @@
+[
+ {
+  "funder": "0xb0a56bf2993e6f0b48d8071f66a3d735393a32e1",
+  "nonce": 10,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 581840392287926394676649,
+  "score": 6,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xc37234ec0f87e88a46b349874cd716e1decf9008",
+    "funded_wei": 1000000000000000,
+    "alloc": 145250792914772148575137,
+    "fund_block": 51904084,
+    "claim_block": 51904126
+   },
+   {
+    "addr": "0x79bcb20738663cdbc48185af2e15492f00acda5d",
+    "funded_wei": 1000000000000000,
+    "alloc": 436589599373154246101512,
+    "fund_block": 51904287,
+    "claim_block": 51904300
+   }
+  ]
+ },
+ {
+  "funder": "0x7c932827bd96482ea58493d71d3d7d375c9b0e4d",
+  "nonce": 6,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 287810920135473355937970,
+  "score": 5,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xf47c30c858516fbf4fff0d4b41f6db0586d9504e",
+    "funded_wei": 10000000000000000,
+    "alloc": 80197688312983798689041,
+    "fund_block": 49206297,
+    "claim_block": 52049965
+   },
+   {
+    "addr": "0xc97d57c9b287835f735d0c51145cf7d0310f838b",
+    "funded_wei": 10000000000000000,
+    "alloc": 207613231822489557248929,
+    "fund_block": 49206348,
+    "claim_block": 52049674
+   }
+  ]
+ },
+ {
+  "funder": "0x144ffb342ca31940729e93b6e9a03c9ba5c88c84",
+  "nonce": 73,
+  "contract": true,
+  "n": 2,
+  "alloc_total": 72603675119628881902676,
+  "score": 5,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x19a461e3132ab3c9013003403088d69645129209",
+    "funded_wei": 1000000000000000,
+    "alloc": 38584727567804629490299,
+    "fund_block": 43822423,
+    "claim_block": 51907827
+   },
+   {
+    "addr": "0xf28fd3584a8ab3dcdc2b4dc91b42b28ed3361d0c",
+    "funded_wei": 1000000000000000,
+    "alloc": 34018947551824252412377,
+    "fund_block": 43822619,
+    "claim_block": 51907652
+   }
+  ]
+ },
+ {
+  "funder": "0xc9323346fe5f0a0c6378327c4445db2ee7bee5f9",
+  "nonce": 57,
+  "contract": false,
+  "n": 5,
+  "alloc_total": 392045639023688242233182,
+  "score": 4,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x242a0db6fd799d19eab1d7150373e511828e0e25",
+    "funded_wei": 100000000000000,
+    "alloc": 44444858816671073935601,
+    "fund_block": 51910899,
+    "claim_block": 51911015
+   },
+   {
+    "addr": "0x510198e303b554a1fd963298186d645159238369",
+    "funded_wei": 100000000000000,
+    "alloc": 45231760225213461185427,
+    "fund_block": 51911061,
+    "claim_block": 51936954
+   },
+   {
+    "addr": "0xa0ca0524705b796ae118464b64b5a4333fc006be",
+    "funded_wei": 100000000000000,
+    "alloc": 88637040725714428320459,
+    "fund_block": 51933193,
+    "claim_block": 51954899
+   },
+   {
+    "addr": "0xda24bf9ed2b19ff923ae0257e230b39c68bb0721",
+    "funded_wei": 50000000000000,
+    "alloc": 75973162887075202913506,
+    "fund_block": 51996402,
+    "claim_block": 51998146
+   },
+   {
+    "addr": "0x2391f49bd8d5860b7dc39f521a00998195ce5fcf",
+    "funded_wei": 50000000000000,
+    "alloc": 137758816369014075878189,
+    "fund_block": 52018641,
+    "claim_block": 52018672
+   }
+  ]
+ },
+ {
+  "funder": "0xd011234f584d278c716dc306015d6dc7ffa4c539",
+  "nonce": 87,
+  "contract": false,
+  "n": 4,
+  "alloc_total": 154183509009047575046535,
+  "score": 4,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x8dbe9ca7870a32003f38942fea25ffc324b30def",
+    "funded_wei": 1000000000000000,
+    "alloc": 38341304075100473843072,
+    "fund_block": 51906230,
+    "claim_block": 51906455
+   },
+   {
+    "addr": "0x9c24a1f1b8f6091cb3b56ca124da472c977cccef",
+    "funded_wei": 1000000000000000,
+    "alloc": 38742347618302410582771,
+    "fund_block": 51906239,
+    "claim_block": 51906312
+   },
+   {
+    "addr": "0x2c30f2aae8ec10238806030a73bd1ee38d2bf9dd",
+    "funded_wei": 1000000000000000,
+    "alloc": 41953984081062014778590,
+    "fund_block": 51906287,
+    "claim_block": 51906388
+   },
+   {
+    "addr": "0x9b5088998fb847295e02b21993d603e7f6afdb7e",
+    "funded_wei": 100000000000000,
+    "alloc": 35145873234582675842102,
+    "fund_block": 52292540,
+    "claim_block": 52292549
+   }
+  ]
+ },
+ {
+  "funder": "0x152b4c68fa08a271d1de51e45f04a9de7d38d7ab",
+  "nonce": 16,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 84753210036350655692180,
+  "score": 4,
+  "tier": "HIGH",
+  "signals": {
+   "private_funder": true,
+   "identical_amounts": true,
+   "tight_funding": false,
+   "tight_claims": true,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x12c1a950e35ef1521832472971c8714b7e7428d9",
+    "funded_wei": 562000000000000,
+    "alloc": 37866868580564568291998,
+    "fund_block": 49178555,
+    "claim_block": 51903834
+   },
+   {
+    "addr": "0x76399c125d8c976f33f1b1fe4e0d99928140a8f8",
+    "funded_wei": 562000000000000,
+    "alloc": 46886341455786087400182,
+    "fund_block": 51904126,
+    "claim_block": 51904146
+   }
+  ]
+ },
+ {
+  "funder": "0x59a2c9bd639226012d59bba67b6990743193af78",
+  "nonce": 71167,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 163747034549532574054599,
+  "score": 4,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x1e8428282924c7480017976ea412ffcf7a571026",
+    "funded_wei": 3954109777148636,
+    "alloc": 95333789883761088690608,
+    "fund_block": 51912248,
+    "claim_block": 51912268
+   },
+   {
+    "addr": "0xba3c161fe5aa27e81b234cfa08a17acc2ad5b034",
+    "funded_wei": 9895230871159194,
+    "alloc": 68413244665771485363991,
+    "fund_block": 51917606,
+    "claim_block": 51917786
+   }
+  ]
+ },
+ {
+  "funder": "0xb981720b788e261a741ca925f3f088790e105d72",
+  "nonce": 33351,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 84117140141779298465790,
+  "score": 4,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x386b5abd868370755ecc7a7a1a42c789ac3019ef",
+    "funded_wei": 872885757192,
+    "alloc": 41598984519131789846733,
+    "fund_block": 51903788,
+    "claim_block": 51903789
+   },
+   {
+    "addr": "0xe35069667e7555024f2811ab8b55a282dd179d12",
+    "funded_wei": 921727603462,
+    "alloc": 42518155622647508619057,
+    "fund_block": 51908639,
+    "claim_block": 51908640
+   }
+  ]
+ },
+ {
+  "funder": "0x1695434de9dcff593bc06f0853737e2703a787ad",
+  "nonce": 126300,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 214203554200561876593789,
+  "score": 4,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": true,
+   "tight_claims": true,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x27b482f3418c6c15b39df8d4e28ab1811e8000c2",
+    "funded_wei": 3268552110178705,
+    "alloc": 34264047406016945778081,
+    "fund_block": 51911383,
+    "claim_block": 51911463
+   },
+   {
+    "addr": "0x4efbb9981e76bbc260da1a629619c736852d2fcf",
+    "funded_wei": 9488387225297495,
+    "alloc": 179939506794544930815708,
+    "fund_block": 51922271,
+    "claim_block": 51922327
+   }
+  ]
+ },
+ {
+  "funder": "0x2cff890f0378a11913b6129b2e97417a2c302680",
+  "nonce": 743224,
+  "contract": false,
+  "n": 3,
+  "alloc_total": 917628264725257336532326,
+  "score": 3,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": true,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xf723bc950fabb459be458c7e85f82dc18d252ae9",
+    "funded_wei": 4232006651024398,
+    "alloc": 783560144509303281777104,
+    "fund_block": 51806078,
+    "claim_block": 51904071
+   },
+   {
+    "addr": "0xd742b047d3575f2a6ac08dddc7af911d894f362f",
+    "funded_wei": 1480153512112533,
+    "alloc": 96888016814060192254665,
+    "fund_block": 51908313,
+    "claim_block": 51908649
+   },
+   {
+    "addr": "0x8d192f13fb6e368c42e846d23175084a31277128",
+    "funded_wei": 1279679402517354,
+    "alloc": 37180103401893862500557,
+    "fund_block": 51910556,
+    "claim_block": 51910661
+   }
+  ]
+ },
+ {
+  "funder": "0x39591e7c099a379fd7b349ebfecaeef439c40454",
+  "nonce": 1425237,
+  "contract": false,
+  "n": 7,
+  "alloc_total": 1322297794663372534900058,
+  "score": 2,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": true,
+   "tight_funding": false,
+   "tight_claims": true,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0xbf4e84e2b743438f713e23300d3a7f8cc94c221c",
+    "funded_wei": 2237050000000000,
+    "alloc": 33740331994354009030813,
+    "fund_block": 49687697,
+    "claim_block": 51904895
+   },
+   {
+    "addr": "0x3a91ce38b2d63c556b37f04f986c097fb57d4056",
+    "funded_wei": 3000000000000000,
+    "alloc": 200000000000000000000000,
+    "fund_block": 51901285,
+    "claim_block": 51903798
+   },
+   {
+    "addr": "0xe5c46cd77de30c1a7e31edde578a04a618e54cae",
+    "funded_wei": 3000000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51901305,
+    "claim_block": 51903788
+   },
+   {
+    "addr": "0x3fcf78e9d34a0177a7c2ca28ae5a9862c57f8525",
+    "funded_wei": 3000000000000000,
+    "alloc": 750000000000000000000000,
+    "fund_block": 51901327,
+    "claim_block": 51903766
+   },
+   {
+    "addr": "0x54321157d46febaadd53d9c00a6329e82ec6eca3",
+    "funded_wei": 3000000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51901690,
+    "claim_block": 51903841
+   },
+   {
+    "addr": "0xefbc32cd236f2b4731c9b4336c8ab80a4f7dff36",
+    "funded_wei": 3000000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51901712,
+    "claim_block": 51903852
+   },
+   {
+    "addr": "0x1556c9987ae0137571ac0826222feecb54860236",
+    "funded_wei": 1016297590000000000,
+    "alloc": 38557462669018525869245,
+    "fund_block": 51904977,
+    "claim_block": 51905115
+   }
+  ]
+ },
+ {
+  "funder": "0x51dbd97fa14f4d78f8afc2e92a692a9e087efb5c",
+  "nonce": 12440,
+  "contract": false,
+  "n": 7,
+  "alloc_total": 1310452741138696038575991,
+  "score": 2,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": true,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xd9ac832fb3204ea41e342e69206ec775caf7d641",
+    "funded_wei": 2444052747110772,
+    "alloc": 147741562176852641617702,
+    "fund_block": 51904391,
+    "claim_block": 51904415
+   },
+   {
+    "addr": "0xd411c4a86725c28321aa2fffa8e69c4cc20681d7",
+    "funded_wei": 2639766417724531,
+    "alloc": 35740707085241306979946,
+    "fund_block": 51904567,
+    "claim_block": 51904653
+   },
+   {
+    "addr": "0xfcc81ebf56841258cf027d823e5cfdc50f4e659a",
+    "funded_wei": 5539890500610352,
+    "alloc": 724272774279557133873077,
+    "fund_block": 51906344,
+    "claim_block": 51906405
+   },
+   {
+    "addr": "0x023a01bec16bfc5a8849796a5a297aca04428090",
+    "funded_wei": 2933387642432876,
+    "alloc": 60426111511204617112983,
+    "fund_block": 51906633,
+    "claim_block": 51906710
+   },
+   {
+    "addr": "0xd8e6200bb0239c1c743d89e06a90b4e22b574f07",
+    "funded_wei": 2606542911490302,
+    "alloc": 40170291576092031211081,
+    "fund_block": 51907639,
+    "claim_block": 51907681
+   },
+   {
+    "addr": "0x6e8d556f9519f40c1ed377010b17306e30006f14",
+    "funded_wei": 2253146381591797,
+    "alloc": 68452472144743281323668,
+    "fund_block": 51980191,
+    "claim_block": 51980197
+   },
+   {
+    "addr": "0x03b239c1502e447fdc19757ae4ef35bb5cac523a",
+    "funded_wei": 2756368755522828,
+    "alloc": 233648822365005026457534,
+    "fund_block": 51981939,
+    "claim_block": 51982068
+   }
+  ]
+ },
+ {
+  "funder": "0x3304e22ddaa22bcdc5fca2269b418046ae7b566a",
+  "nonce": 6703763,
+  "contract": false,
+  "n": 48,
+  "alloc_total": 5234045632490616712071144,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": true,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x750a5987cc789fbdb815cb4e727dde22dbbb2479",
+    "funded_wei": 3535581560000000000,
+    "alloc": 39750724084937683100781,
+    "fund_block": 4985026,
+    "claim_block": 51999343
+   },
+   {
+    "addr": "0x7d57b8b8a731cc1fc1e661842790e1864d5cf4e8",
+    "funded_wei": 2491800000000000000,
+    "alloc": 37768448633131032680049,
+    "fund_block": 6796810,
+    "claim_block": 51903909
+   },
+   {
+    "addr": "0xdab9381b813cfd4c67ce8ee26ca5dc959c6d09dd",
+    "funded_wei": 599900000000000000,
+    "alloc": 43748142392670854087670,
+    "fund_block": 12753860,
+    "claim_block": 51903705
+   },
+   {
+    "addr": "0x64e31fea2da2e6ead8501ccdbfd24460643431ea",
+    "funded_wei": 29950000000000000,
+    "alloc": 38906955029385918057678,
+    "fund_block": 29831740,
+    "claim_block": 51965574
+   },
+   {
+    "addr": "0x440a9778aa5bb0df9c0f0b6ea2a93aee850fb465",
+    "funded_wei": 67382000000000000,
+    "alloc": 39115882957320905200760,
+    "fund_block": 29865217,
+    "claim_block": 51905726
+   },
+   {
+    "addr": "0x17761b5f07c1820b5d4e0de03e01f2bc019ecc9d",
+    "funded_wei": 99950000000000000,
+    "alloc": 335220233397524518441455,
+    "fund_block": 31248661,
+    "claim_block": 51942253
+   },
+   {
+    "addr": "0x6e46fd8067089427bd61a16787e44fd4d2f24482",
+    "funded_wei": 3500000000000000,
+    "alloc": 54470412274621215963953,
+    "fund_block": 49100781,
+    "claim_block": 51903958
+   },
+   {
+    "addr": "0x9213ce770feea746c2fc96a07d6d54cf52c7d539",
+    "funded_wei": 6971000000000000,
+    "alloc": 48501097222374371598886,
+    "fund_block": 49163937,
+    "claim_block": 51904685
+   },
+   {
+    "addr": "0x208943c711abf2a1e81b42194be4df8c47f9d583",
+    "funded_wei": 5450000000000000,
+    "alloc": 68251253109639389427998,
+    "fund_block": 49167755,
+    "claim_block": 51904983
+   },
+   {
+    "addr": "0xb146fbb27d1e55d5fdbf46ded64497f7ea9fb2ac",
+    "funded_wei": 3646000000000000,
+    "alloc": 33744081631414231839854,
+    "fund_block": 49168301,
+    "claim_block": 51903932
+   },
+   {
+    "addr": "0x962829767aba797c02a0ef03aeafd07dd44a2daf",
+    "funded_wei": 5044000000000000,
+    "alloc": 109078277695549781600646,
+    "fund_block": 49169060,
+    "claim_block": 51903996
+   },
+   {
+    "addr": "0xa09702df4754ed369ef4c003da4582c25a29fd19",
+    "funded_wei": 2240000000000000,
+    "alloc": 412250488297520164337161,
+    "fund_block": 49170791,
+    "claim_block": 51903784
+   },
+   {
+    "addr": "0x55055f0efe364d103c43bb84af01219b0fd356b4",
+    "funded_wei": 2375000000000000,
+    "alloc": 184816614732747325645150,
+    "fund_block": 49171688,
+    "claim_block": 51910499
+   },
+   {
+    "addr": "0x92771256fdb01c0ddf86d18f6def572b34e61906",
+    "funded_wei": 9189000000000000,
+    "alloc": 228544869433906495417214,
+    "fund_block": 49172330,
+    "claim_block": 51905369
+   },
+   {
+    "addr": "0x5ed50983f763b3cd288acf6557e081a882416771",
+    "funded_wei": 5226000000000000,
+    "alloc": 172147452090522090516054,
+    "fund_block": 49173202,
+    "claim_block": 51904234
+   },
+   {
+    "addr": "0x6920f48b0a09ebe511c0ccced45d14e9458085c9",
+    "funded_wei": 16393000000000000,
+    "alloc": 53779510964154906916606,
+    "fund_block": 49613250,
+    "claim_block": 51903955
+   },
+   {
+    "addr": "0xfaf97b50e112bb1044813dcc5b8b0336bfb54742",
+    "funded_wei": 5319000000000000,
+    "alloc": 691449332378567139660680,
+    "fund_block": 49693579,
+    "claim_block": 51907028
+   },
+   {
+    "addr": "0xe894f6607c343f9851d69173831d5f07d67a3700",
+    "funded_wei": 5244000000000000,
+    "alloc": 63039599719513262542223,
+    "fund_block": 49745483,
+    "claim_block": 51937059
+   },
+   {
+    "addr": "0x0f5ff3e4dd5a376535abf02d6887ae08b22adfb6",
+    "funded_wei": 19950000000000000,
+    "alloc": 48401020227917358766351,
+    "fund_block": 49771427,
+    "claim_block": 51904011
+   },
+   {
+    "addr": "0x1bd10da97b9dc92ab7f83ce4ca17ee33bc0eba0d",
+    "funded_wei": 4531000000000000,
+    "alloc": 51750493402414487007114,
+    "fund_block": 49807346,
+    "claim_block": 51905282
+   },
+   {
+    "addr": "0xf15ddaf69dc4870600606402033bcf5c4d5c0adf",
+    "funded_wei": 5244000000000000,
+    "alloc": 34466873270212702861962,
+    "fund_block": 49827170,
+    "claim_block": 51906796
+   },
+   {
+    "addr": "0x73c2e8d7cb588434a2b188719a00132a335642ce",
+    "funded_wei": 10050000000000000,
+    "alloc": 77804210695409438100473,
+    "fund_block": 49916208,
+    "claim_block": 51905805
+   },
+   {
+    "addr": "0x8d7175fbafe46924bcd3010c6c28040cf987824e",
+    "funded_wei": 1959000000000000,
+    "alloc": 54138768728488733358649,
+    "fund_block": 50389645,
+    "claim_block": 51903770
+   },
+   {
+    "addr": "0x46f26b08dac8697b8e7d71f755f0c591e2af4246",
+    "funded_wei": 1950000000000000,
+    "alloc": 36215211208617944621486,
+    "fund_block": 51823114,
+    "claim_block": 51904843
+   },
+   {
+    "addr": "0xb80c0813cc0bfe724a2da0bf14ade55cd64202a6",
+    "funded_wei": 1950000000000000,
+    "alloc": 200000000000000000000000,
+    "fund_block": 51897291,
+    "claim_block": 51903872
+   },
+   {
+    "addr": "0xe5a9cf4706a2b253c245a56b6b92c51bbaf2bf7a",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902221,
+    "claim_block": 51903958
+   },
+   {
+    "addr": "0x43d4435e2edb1075592b24c91639ee8caab35219",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902378,
+    "claim_block": 51904061
+   },
+   {
+    "addr": "0x419d695440820593a5c3a8cb3f2f625f8b3d8667",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902491,
+    "claim_block": 51904115
+   },
+   {
+    "addr": "0x81239970fc4fabf286e9a37ff31e41f0f91e25f4",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902545,
+    "claim_block": 51904169
+   },
+   {
+    "addr": "0xe00f7470654673cf8aa61fa324ecfb277105d72a",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902626,
+    "claim_block": 51904220
+   },
+   {
+    "addr": "0x4868b897805da7f8dc337471332deeb299d00e20",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51902718,
+    "claim_block": 51904242
+   },
+   {
+    "addr": "0x486ec7a4ca2e31e2fc324ee23b071bd1a1c70554",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51903340,
+    "claim_block": 51903859
+   },
+   {
+    "addr": "0xc3b91a4754e084be4ca7fb1175fa599332e78300",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51903398,
+    "claim_block": 51903866
+   },
+   {
+    "addr": "0xe1492ba3ec09a7db0e9fc4f6e36dd33ba2e8d1f4",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51903451,
+    "claim_block": 51903878
+   },
+   {
+    "addr": "0x40142390e3e977fab8fa58b9c5fae4eac5a2c439",
+    "funded_wei": 1950000000000000,
+    "alloc": 100000000000000000000000,
+    "fund_block": 51903484,
+    "claim_block": 51903887
+   },
+   {
+    "addr": "0x43d1c9438055899d6b01cdaed4f364b8a8eaeed0",
+    "funded_wei": 1950000000000000,
+    "alloc": 35741318902821332630194,
+    "fund_block": 51903712,
+    "claim_block": 51903777
+   },
+   {
+    "addr": "0x6909e319f1f06e889cbea77ad8519e99355532b8",
+    "funded_wei": 9950000000000000,
+    "alloc": 42207376522427267276830,
+    "fund_block": 51904758,
+    "claim_block": 51904783
+   },
+   {
+    "addr": "0x787d4b9f5c2cc102de39fa449564eaf3c470145e",
+    "funded_wei": 3646000000000000,
+    "alloc": 200000000000000000000000,
+    "fund_block": 51906879,
+    "claim_block": 51906888
+   },
+   {
+    "addr": "0x1b1c61f8732e2443e8a66bf1adefc72ea4eb01c8",
+    "funded_wei": 2446000000000000,
+    "alloc": 80107631219255972911947,
+    "fund_block": 51906998,
+    "claim_block": 51907047
+   },
+   {
+    "addr": "0x2d7d2d0021b5ec7b54ec9e2209adce82634bbe4b",
+    "funded_wei": 2157000000000000,
+    "alloc": 115470010141159400668270,
+    "fund_block": 51907587,
+    "claim_block": 51907650
+   },
+   {
+    "addr": "0xeca0814b85953386c93002fe1178d1131fd61718",
+    "funded_wei": 4950000000000000,
+    "alloc": 38965553136696203077963,
+    "fund_block": 51908419,
+    "claim_block": 51908477
+   },
+   {
+    "addr": "0x893dcbdcd7492174d2773d9f20999fac5ed758a5",
+    "funded_wei": 6650000000000000,
+    "alloc": 33667392506242890533340,
+    "fund_block": 51909653,
+    "claim_block": 51909792
+   },
+   {
+    "addr": "0x9f0d4cbe68011bf22619927b43d52e910cdc49ac",
+    "funded_wei": 1950000000000000,
+    "alloc": 36120311980559821597783,
+    "fund_block": 51916006,
+    "claim_block": 51916058
+   },
+   {
+    "addr": "0x242934ced2ee393909e3e5a3ac124e61c65a48c1",
+    "funded_wei": 1950000000000000,
+    "alloc": 36102266985029438224560,
+    "fund_block": 51916247,
+    "claim_block": 51916259
+   },
+   {
+    "addr": "0x54b9a69e7b8da1466209bfb42bc58ffa16c91771",
+    "funded_wei": 2713000000000000,
+    "alloc": 150590626101556429982957,
+    "fund_block": 51927514,
+    "claim_block": 51927541
+   },
+   {
+    "addr": "0x8df9a299ab154b11dc4af97c8fc509b9ea529db8",
+    "funded_wei": 2701000000000000,
+    "alloc": 84892572691457077262571,
+    "fund_block": 51935048,
+    "claim_block": 51935137
+   },
+   {
+    "addr": "0x4a09c2a642e7a0a4f2a5f3864acdd2cd4e43aecb",
+    "funded_wei": 2423000000000000,
+    "alloc": 170675179338228207169287,
+    "fund_block": 51975416,
+    "claim_block": 51975429
+   },
+   {
+    "addr": "0x8f02cb64f7057887329f083c8285fb7cec5bc44f",
+    "funded_wei": 1950000000000000,
+    "alloc": 52145439386620718984589,
+    "fund_block": 52065721,
+    "claim_block": 52065755
+   }
+  ]
+ },
+ {
+  "funder": "0x8c826f795466e39acbff1bb4eeeb759609377ba1",
+  "nonce": 2424464,
+  "contract": false,
+  "n": 8,
+  "alloc_total": 775808861033366243884691,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xdfff0e5e950eb6f985803384ad3c3c32d7c610ad",
+    "funded_wei": 21489882511923,
+    "alloc": 34093253051789424808472,
+    "fund_block": 50951984,
+    "claim_block": 51903747
+   },
+   {
+    "addr": "0xb4eebb9fb8d6ec26052947070a085524d6f2b3ed",
+    "funded_wei": 2908470213525996,
+    "alloc": 123504241078535347863435,
+    "fund_block": 51903842,
+    "claim_block": 51903896
+   },
+   {
+    "addr": "0xb022d4be0908305104f41697232b8aa9bb652fcb",
+    "funded_wei": 11518114465716,
+    "alloc": 268908527402762586730038,
+    "fund_block": 51907785,
+    "claim_block": 51907871
+   },
+   {
+    "addr": "0x08095fcf189edd91bf5efca961b2030df8f8820c",
+    "funded_wei": 993112130384015,
+    "alloc": 73425790093638277549455,
+    "fund_block": 51910817,
+    "claim_block": 51910832
+   },
+   {
+    "addr": "0x2f282e5c4a445f40e760a6ff0b70befd313d4c7f",
+    "funded_wei": 9934793629659636,
+    "alloc": 115252496357694546576362,
+    "fund_block": 51927075,
+    "claim_block": 51939798
+   },
+   {
+    "addr": "0x28e6425f12208133748b684d82dc6de3d730156a",
+    "funded_wei": 11791989315025,
+    "alloc": 48246798366565528164437,
+    "fund_block": 51938168,
+    "claim_block": 51938292
+   },
+   {
+    "addr": "0xab4955ddce06e434636b4b7216d30505cba9029a",
+    "funded_wei": 91795952772976,
+    "alloc": 67719068417002402089374,
+    "fund_block": 51964791,
+    "claim_block": 51965809
+   },
+   {
+    "addr": "0x07fca632ac1c5db599b1e50bbc8af8c03b2c35aa",
+    "funded_wei": 49698051143506,
+    "alloc": 44658686265378130103118,
+    "fund_block": 51968270,
+    "claim_block": 51968340
+   }
+  ]
+ },
+ {
+  "funder": "0x4e3ae00e8323558fa5cac04b152238924aa31b60",
+  "nonce": 2601951,
+  "contract": false,
+  "n": 6,
+  "alloc_total": 1114599214822173585729440,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": true,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x8cb8cd4dc37983e7fb58afe1b610bc68a4fa9a20",
+    "funded_wei": 5580000000000000,
+    "alloc": 34007009362470793658070,
+    "fund_block": 29316010,
+    "claim_block": null
+   },
+   {
+    "addr": "0x8199f0b8fe286de19a0e737f192ac759865b9122",
+    "funded_wei": 3708700000000000,
+    "alloc": 52459108363102351875810,
+    "fund_block": 51793209,
+    "claim_block": 51905662
+   },
+   {
+    "addr": "0x24da44100a7ce93424fa0c5c6b1899a9acf2b61d",
+    "funded_wei": 4118700000000000,
+    "alloc": 39242287160443794277775,
+    "fund_block": 51892239,
+    "claim_block": 51904564
+   },
+   {
+    "addr": "0x10f576be3c845e7c8dc317b349741f4514d7398e",
+    "funded_wei": 14968700000000000,
+    "alloc": 40714130293348668551949,
+    "fund_block": 51927579,
+    "claim_block": 51927743
+   },
+   {
+    "addr": "0x14611eb26013bbed4aa514a44bfc0e4c3e06224a",
+    "funded_wei": 3998700000000000,
+    "alloc": 714362309823957828674122,
+    "fund_block": 52148559,
+    "claim_block": 52149173
+   },
+   {
+    "addr": "0xce5ca792dad0ec6e1a72d3016219c2da24ab1b87",
+    "funded_wei": 4998700000000000,
+    "alloc": 233814369818850148691714,
+    "fund_block": 52148709,
+    "claim_block": 52148888
+   }
+  ]
+ },
+ {
+  "funder": "0xa7b5ce53d71d2215d679642307adfa3f39de5448",
+  "nonce": 217551,
+  "contract": false,
+  "n": 3,
+  "alloc_total": 125125695876409413456599,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xfc9c7ef4ca6daf81f6276c40213afa7791bd0569",
+    "funded_wei": 2031739423245,
+    "alloc": 43356862617994306159436,
+    "fund_block": 35689347,
+    "claim_block": 51988058
+   },
+   {
+    "addr": "0xb3376facc6c3feaf2016c6b489fa8cbc64ebe6f8",
+    "funded_wei": 1612044558873,
+    "alloc": 46537383909492809589022,
+    "fund_block": 35875481,
+    "claim_block": 51956098
+   },
+   {
+    "addr": "0x3cdd9cfcd00186bf2279ffe0057ee2817666bd08",
+    "funded_wei": 2749269589366,
+    "alloc": 35231449348922297708141,
+    "fund_block": 38038444,
+    "claim_block": 51906616
+   }
+  ]
+ },
+ {
+  "funder": "0x6dcbce46a8b494c885d0e7b6817d2b519df64467",
+  "nonce": 2107901,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 176785397011649945653147,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": true,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x9ea0d30e2c80171e1aece22d41f67c0b4aa02bf8",
+    "funded_wei": 10849820000000000,
+    "alloc": 38610596134179691292630,
+    "fund_block": 10011185,
+    "claim_block": 51916733
+   },
+   {
+    "addr": "0x9ebd931fc653f0725051157a1b8dc2152e09a029",
+    "funded_wei": 28273270000000000,
+    "alloc": 138174800877470254360517,
+    "fund_block": 27589346,
+    "claim_block": 51908019
+   }
+  ]
+ },
+ {
+  "funder": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+  "nonce": 556809,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 205599955298345897523688,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0x02f5109b97591a7dd17e0f2a01e0a57a34addefd",
+    "funded_wei": 1683844737964158,
+    "alloc": 111548727658708972448041,
+    "fund_block": 48931456,
+    "claim_block": 51904129
+   },
+   {
+    "addr": "0xca31e628218e70c7fc1b3202a984ec029c157570",
+    "funded_wei": 1341070349891271,
+    "alloc": 94051227639636925075647,
+    "fund_block": 52109097,
+    "claim_block": 52158839
+   }
+  ]
+ },
+ {
+  "funder": "0x91604f590d66ace8975eed6bd16cf55647d1c499",
+  "nonce": 1227062,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 93336072163967113571346,
+  "score": 1,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": true
+  },
+  "members": [
+   {
+    "addr": "0xbf5543cad481aa1246bcb2154a7f57aa1d0ead6b",
+    "funded_wei": 897961274883,
+    "alloc": 43567583415608976330683,
+    "fund_block": 44302686,
+    "claim_block": 52014516
+   },
+   {
+    "addr": "0xd2ac5cef7e3f21f08f4a25b03f242893c99c5a47",
+    "funded_wei": 1305793645114,
+    "alloc": 49768488748358137240663,
+    "fund_block": 51905338,
+    "claim_block": 51905339
+   }
+  ]
+ },
+ {
+  "funder": "0xacc0c1f672b03b9a5fed4535f840f09b85f40e98",
+  "nonce": 21266,
+  "contract": false,
+  "n": 17,
+  "alloc_total": 1744881891489358177379463,
+  "score": 0,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x4f3046c4a371a6ae0f4fbb151e62d9db02c3caba",
+    "funded_wei": 9998516596989000,
+    "alloc": 421507410087593329850532,
+    "fund_block": 49139409,
+    "claim_block": 51922345
+   },
+   {
+    "addr": "0x511e8d0cb85a381625bed53ba6d785e2d526b586",
+    "funded_wei": 290125214011949,
+    "alloc": 121670033815324682471453,
+    "fund_block": 49141962,
+    "claim_block": 51908811
+   },
+   {
+    "addr": "0x27efadb6fdd55502cdda7acd1913355e148d26da",
+    "funded_wei": 2262664425151047,
+    "alloc": 37478938256072968969225,
+    "fund_block": 49168867,
+    "claim_block": 51906727
+   },
+   {
+    "addr": "0x00cb1524de844004827288f3a9922e28a0a1fdb1",
+    "funded_wei": 2819643430431121,
+    "alloc": 38988711921935112129788,
+    "fund_block": 49177509,
+    "claim_block": 51935416
+   },
+   {
+    "addr": "0xb396ecaf2e68def8739d61d7f8a095eda63ed736",
+    "funded_wei": 1126011786614714,
+    "alloc": 45907951134249037956256,
+    "fund_block": 49178886,
+    "claim_block": 51904323
+   },
+   {
+    "addr": "0x2b323b311a283ba72b2a82a03b835d1f46a28fea",
+    "funded_wei": 33816155843367582,
+    "alloc": 104613967094509539438113,
+    "fund_block": 49181977,
+    "claim_block": 52031484
+   },
+   {
+    "addr": "0x0105b190386b14b2d1b77b085507dbb40fe7151a",
+    "funded_wei": 2811157235326387,
+    "alloc": 135165357948876607521199,
+    "fund_block": 49209813,
+    "claim_block": 51929042
+   },
+   {
+    "addr": "0xbf4d92a917fdbe845aeb3b0ebea4d15d7bfc8e1c",
+    "funded_wei": 3917223817667884,
+    "alloc": 52079824140443628809929,
+    "fund_block": 49224781,
+    "claim_block": 51904338
+   },
+   {
+    "addr": "0xa7979bf13cf4949614ac6c7d308f809ae2712ddf",
+    "funded_wei": 2795435000217675,
+    "alloc": 84175334504986601187437,
+    "fund_block": 49224949,
+    "claim_block": 51946231
+   },
+   {
+    "addr": "0xa42d155fb820c196fad9840df281e9b34ecc8491",
+    "funded_wei": 2829430750159568,
+    "alloc": 34247979434611721642446,
+    "fund_block": 49521923,
+    "claim_block": 51905161
+   },
+   {
+    "addr": "0x591f226fb4ecee74f3ad4675efd47cc3c5e848f2",
+    "funded_wei": 1715917950927952,
+    "alloc": 193258834730980743452926,
+    "fund_block": 51755036,
+    "claim_block": 51904182
+   },
+   {
+    "addr": "0x8cb1f03e6979d031e0219c3ee1067293c8795ebb",
+    "funded_wei": 2351657354361974,
+    "alloc": 39674653362896126116910,
+    "fund_block": 51777627,
+    "claim_block": 51906497
+   },
+   {
+    "addr": "0x67dfaedeed55a1e2a3876f38221c2db85daeb891",
+    "funded_wei": 1151562137760323,
+    "alloc": 34549042589002270950785,
+    "fund_block": 51808843,
+    "claim_block": 51904089
+   },
+   {
+    "addr": "0xbb3e06425089752f53b60670276ae44468c095a1",
+    "funded_wei": 1725830048886066,
+    "alloc": 72976633274267632758438,
+    "fund_block": 51811639,
+    "claim_block": 51906262
+   },
+   {
+    "addr": "0xc758cd6a39a8eb18e98df2a4f38dc8ac72742994",
+    "funded_wei": 1998475000000000,
+    "alloc": 224180574220835000063425,
+    "fund_block": 52028169,
+    "claim_block": 52028272
+   },
+   {
+    "addr": "0xe57398590d11f5aacc6e0b120d532044f7af3e2b",
+    "funded_wei": 1112433007044631,
+    "alloc": 55221439682068831483116,
+    "fund_block": 52071330,
+    "claim_block": 52071390
+   },
+   {
+    "addr": "0x7a4d0c11e6777839b63e6d5e4a44793f73a6dbc2",
+    "funded_wei": 1117124315868462,
+    "alloc": 49185205290704342577485,
+    "fund_block": 52071539,
+    "claim_block": 52071587
+   }
+  ]
+ },
+ {
+  "funder": "0x1b1d2149d656f8ca33fb633e6f642b5a2426b53d",
+  "nonce": 293342,
+  "contract": false,
+  "n": 12,
+  "alloc_total": 1772025503662539645364005,
+  "score": 0,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x981755eb0ad24e257aba59f5c35e5c9737e340df",
+    "funded_wei": 3535080000000000,
+    "alloc": 56027727996711799527503,
+    "fund_block": 49177408,
+    "claim_block": 51903944
+   },
+   {
+    "addr": "0xfadf5083f0ac449961a8a072370021706f723321",
+    "funded_wei": 11299600000000000,
+    "alloc": 409781513223442176411840,
+    "fund_block": 49257560,
+    "claim_block": 51909347
+   },
+   {
+    "addr": "0x73548b73a78d1966e91a59421c304effcfbe0f96",
+    "funded_wei": 5018570000000000,
+    "alloc": 41737382773695973703699,
+    "fund_block": 49532833,
+    "claim_block": 51907016
+   },
+   {
+    "addr": "0x2ef8bd5232d7f97493ad0a760e04a29f789d537b",
+    "funded_wei": 1123830000000000,
+    "alloc": 406739967167414303518305,
+    "fund_block": 50632020,
+    "claim_block": 51906084
+   },
+   {
+    "addr": "0xc84799a2d21b1132d39fb05270b6c90f410a450e",
+    "funded_wei": 1961900000000000,
+    "alloc": 66025656702147549256752,
+    "fund_block": 51824509,
+    "claim_block": 51905462
+   },
+   {
+    "addr": "0xca2618726883df2112b6a5bc14ac27a4efbd469b",
+    "funded_wei": 1117420000000000,
+    "alloc": 36648855297903672998881,
+    "fund_block": 51840777,
+    "claim_block": 51921232
+   },
+   {
+    "addr": "0x6fd4dbd24d96e8631654728ed646bc554471d0db",
+    "funded_wei": 3486670000000000,
+    "alloc": 164575906816543145692333,
+    "fund_block": 51904951,
+    "claim_block": 51905101
+   },
+   {
+    "addr": "0x69f4b605bfbb04ad544792756581c7653fe0fd03",
+    "funded_wei": 46214060000000000,
+    "alloc": 60461029737559376146868,
+    "fund_block": 51907843,
+    "claim_block": 51907917
+   },
+   {
+    "addr": "0xc9d5f0e6a8c49057b347d168b37b1d1aebaa70ec",
+    "funded_wei": 11017340000000000,
+    "alloc": 51201663283864063875871,
+    "fund_block": 51909773,
+    "claim_block": 51909781
+   },
+   {
+    "addr": "0x8b8291f4d43cd878ec58cf1136af321d4dda4756",
+    "funded_wei": 3082870000000000,
+    "alloc": 81748817055705048207841,
+    "fund_block": 51931307,
+    "claim_block": 51931429
+   },
+   {
+    "addr": "0x663f5fe05233acedaf5e4876d3ad01de46991318",
+    "funded_wei": 1635760000000000,
+    "alloc": 281167683434324391120531,
+    "fund_block": 52001334,
+    "claim_block": 52001528
+   },
+   {
+    "addr": "0xb58601464ecdfcb6734c94c8d691a9103165f497",
+    "funded_wei": 361410000000000,
+    "alloc": 115909300173228144903581,
+    "fund_block": 52930524,
+    "claim_block": null
+   }
+  ]
+ },
+ {
+  "funder": "0x97b9d2102a9a65a26e1ee82d59e42d1b73b68689",
+  "nonce": 2705333,
+  "contract": false,
+  "n": 5,
+  "alloc_total": 639984758734697204394159,
+  "score": 0,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x5d4121530c66f87314754f822d1d5808469706b2",
+    "funded_wei": 9960000000000000,
+    "alloc": 39886130762730104459051,
+    "fund_block": 36826313,
+    "claim_block": 51929939
+   },
+   {
+    "addr": "0x0bb7343d4157902f6fe21dc7674f7f8d6d038f13",
+    "funded_wei": 5254700000000000,
+    "alloc": 63019495329710009055394,
+    "fund_block": 48990653,
+    "claim_block": 51949638
+   },
+   {
+    "addr": "0x0185c899a945b3957f67647aa8b36dd591f921f5",
+    "funded_wei": 30127980000000000,
+    "alloc": 142698552959760334761725,
+    "fund_block": 49694948,
+    "claim_block": 51904763
+   },
+   {
+    "addr": "0x8ef0d5349ef9b388f2fc5b3c045f7f2fac253ddb",
+    "funded_wei": 5642260000000000,
+    "alloc": 75963438314993011229028,
+    "fund_block": 49743803,
+    "claim_block": 51905346
+   },
+   {
+    "addr": "0x5f405b8e0d066ac97ffaf9bdbffe0596b1416054",
+    "funded_wei": 8947650000000000,
+    "alloc": 318417141367503744888961,
+    "fund_block": 49870223,
+    "claim_block": 51905719
+   }
+  ]
+ },
+ {
+  "funder": "0x03ad6e077fdf71fa80497cc0ca117b255172d4d8",
+  "nonce": 6907,
+  "contract": false,
+  "n": 2,
+  "alloc_total": 305809927597219812285735,
+  "score": 0,
+  "tier": "EXCLUDED-INFRA",
+  "signals": {
+   "private_funder": false,
+   "identical_amounts": false,
+   "tight_funding": false,
+   "tight_claims": false,
+   "fast_claim": false,
+   "dust_funding": false
+  },
+  "members": [
+   {
+    "addr": "0x171adf423458ce551013392f53ae9801abb11048",
+    "funded_wei": 6090260000000000,
+    "alloc": 46490254802716605349328,
+    "fund_block": 47787369,
+    "claim_block": 51904269
+   },
+   {
+    "addr": "0x2d1f95beb2a6c7e163b70756b18d03db1fcd7a6a",
+    "funded_wei": 125136530000000000,
+    "alloc": 259319672794503206936407,
+    "fund_block": 51997776,
+    "claim_block": 51998072
+   }
+  ]
+ }
+]
